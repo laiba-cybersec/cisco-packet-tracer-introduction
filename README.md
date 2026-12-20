@@ -24,6 +24,6 @@ Certificate :
 Certificate:
 <img width="1067" height="614" alt="Screenshot (112)" src="https://github.com/user-attachments/assets/347638cf-267c-494e-8bf6-0323a5268b8b" />
 
-[cisco packet tracer](course-3-exploring-internet-of-things-with-cisco-packet-tracer)
+[cisco packet tracer introduction](course-3-exploring-internet-of-things-with-cisco-packet-tracer)
 
  
