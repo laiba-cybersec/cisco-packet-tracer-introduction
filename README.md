@@ -18,6 +18,7 @@ In this short course : I learned how to navigate the Logical and Physical worksp
 
 ## Course 2: Exploring Networks with Cisco packet tracer  
 **Grade:** 100/100
+
  In this short course: I learned how to build and explore a home and small business network topology using Cisco packet tracer. I practiced connecting end device like PCs, laptops, and Wireless devices to a router, examining how data flows through a network in Simulation Mode and using IP addressing and Ping to verify communication between device.
 <img width="1366" height="768" alt="Screenshot (106)" src="https://github.com/user-attachments/assets/9e171f7c-95d7-45c8-a3fa-730eebcddecc" />. 
 <img width="1366" height="768" alt="Screenshot (107)" src="https://github.com/user-attachments/assets/2ad25132-7077-4b79-908c-094f6f474fba" />
