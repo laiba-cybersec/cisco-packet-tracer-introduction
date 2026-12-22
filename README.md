@@ -1,4 +1,4 @@
-# Cisco Network Academy 
+# Cisco Networking Academy 
 # Cisco-Packet-Tracer-Introduction
 ## Course 1: Getting started with Cisco Packet Tracer
 **Grade:** 80/100
@@ -19,9 +19,9 @@ In this short course: I learned how to navigate the Logical and Physical workspa
 ## Course 2: Exploring Networks with Cisco Packet Tracer  
 **Grade:** 100/100
 
- In this short course: I learned how to build and explore a home and small business network topology using Cisco packet tracer. I practiced connecting end devices like PCs, laptops, and Wireless devices, to a router, examining how data flows through a network in Simulation Mode and using IP addressing and Ping to verify communication between devices.
+ In this short course: I learned how to build and explore a home and small business network topology using Cisco Packet Tracer. I practiced connecting end devices like PCs, laptops, and Wireless devices, to a router, examining how data flows through a network in Simulation Mode and using IP addressing and Ping to verify communication between devices.
 
-<img width="1366" height="768" alt="Screenshot (106)" src="https://github.com/user-attachments/assets/9e171f7c-95d7-45c8-a3fa-730eebcddecc" />. 
+<img width="1366" height="768" alt="Screenshot (106)" src="https://github.com/user-attachments/assets/9e171f7c-95d7-45c8-a3fa-730eebcddecc" />
 <img width="1366" height="768" alt="Screenshot (107)" src="https://github.com/user-attachments/assets/2ad25132-7077-4b79-908c-094f6f474fba" />
 
 ### Achievement
@@ -36,7 +36,7 @@ In this short course: I learned how to navigate the Logical and Physical workspa
 **Grade:** 100/100 
 <img width="1366" height="768" alt="Screenshot (117)" src="https://github.com/user-attachments/assets/0f90fbe5-9c19-40d6-bcc4-ec047d16059e" />
 
-In this short course: I learned how to design and explore smart IoT environments in Cisco packet tracer, connect sensors, actuators, and smart devices to a network, monitor device state, and automation rules and test connectivity and data flow between IoT endpoints.
+In this short course: I learned how to design and explore smart IoT environments in Cisco Packet Tracer, connect sensors, actuators, and smart devices to a network, monitor device state, and automation rules and test connectivity and data flow between IoT endpoints.
 <img width="1366" height="768" alt="Screenshot (113)" src="https://github.com/user-attachments/assets/54ea78cd-f124-4438-bbf7-dab6d92054a8" />
 <img width="1366" height="768" alt="Screenshot (116)" src="https://github.com/user-attachments/assets/802a5799-527f-4c5d-823c-237abc6ec81f" />
 
