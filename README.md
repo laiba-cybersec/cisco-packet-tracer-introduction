@@ -1,6 +1,6 @@
 # Cisco Network Academy 
 # Cisco-Packet-Tracer-Introduction
-## Course 1: Getting started with Cisco packet tracer
+## Course 1: Getting started with Cisco Packet Tracer
 **Grade:** 80/100
 <img width="1366" height="768" alt="Screenshot (94)" src="https://github.com/user-attachments/assets/121ae676-9371-4deb-913b-8dfe7596483a" />
 
@@ -16,7 +16,7 @@ In this short course: I learned how to navigate the Logical and Physical workspa
 
 [Cisco Packet Tracer Introduction](course-2-exploring-networks-with-cisco-packet-tracer)
 
-## Course 2: Exploring Networks with Cisco packet tracer  
+## Course 2: Exploring Networks with Cisco Packet Tracer  
 **Grade:** 100/100
 
  In this short course: I learned how to build and explore a home and small business network topology using Cisco packet tracer. I practiced connecting end devices like PCs, laptops, and Wireless devices, to a router, examining how data flows through a network in Simulation Mode and using IP addressing and Ping to verify communication between devices.
@@ -32,13 +32,12 @@ In this short course: I learned how to navigate the Logical and Physical workspa
 <img width="1067" height="614" alt="Screenshot (112)" src="https://github.com/user-attachments/assets/347638cf-267c-494e-8bf6-0323a5268b8b" />
 
 [Cisco Packet Tracer Introduction](course-3-exploring-internet-of-things-with-cisco-packet-tracer)
-## Course 3: Internet of things with Cisco packet tracer  IoT. 
-**Grade:** 100/100. 
+## Course 3: Internet of things with Cisco Packet Tracer  (IoT) 
+**Grade:** 100/100 
 <img width="1366" height="768" alt="Screenshot (117)" src="https://github.com/user-attachments/assets/0f90fbe5-9c19-40d6-bcc4-ec047d16059e" />
 
 In this short course: I learned how to design and explore smart IoT environments in Cisco packet tracer, connect sensors, actuators, and smart devices to a network, monitor device state, and automation rules and test connectivity and data flow between IoT endpoints.
 <img width="1366" height="768" alt="Screenshot (113)" src="https://github.com/user-attachments/assets/54ea78cd-f124-4438-bbf7-dab6d92054a8" />
-
 <img width="1366" height="768" alt="Screenshot (116)" src="https://github.com/user-attachments/assets/802a5799-527f-4c5d-823c-237abc6ec81f" />
 
 ### Achievement  
